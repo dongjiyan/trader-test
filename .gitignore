@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Data files (Exclude large CSVs or sensitive data if you don't want them tracked)
+# data/*.csv
+
+# Streamlit config/cache
+.streamlit/
+.pytest_cache/
